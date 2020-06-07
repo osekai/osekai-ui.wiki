@@ -28,7 +28,12 @@ This is an example content used on an example website.
 Panels automatically scale depending on the screen size.
 
 
-You can also add a subtitle to the panels, using <h1 class="oui-p-subheader"></h1>
+
+
+
+
+
+You can also add a subtitle to the panels, using `<h1 class="oui-p-subheader"></h1>`
 
 ```html
         <div class="oui-paneloutside">
