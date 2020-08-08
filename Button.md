@@ -11,8 +11,8 @@ You can see them in use here.
 <button class="oui-button oui-b-light">Light/White button</button>
 ```
 
-dark: oui-b-dark
-light: oui-b-light
+_Dark: oui-b-dark<br>_
+_Light: oui-b-light_
 
 You can use oui-button on any type of button, for example here.
 
