@@ -2,6 +2,15 @@
 There are two types of text inputs, expandable and fixed.
 
 ![](https://upload.hubza.co.uk/i/firefox_2kBCdROaAI_2020-July-03.png)
+Expandable 
+<div class="oui-tbcontainer"> 
+    <span class="oui-textbox oui-textbox-100" role="textbox" contenteditable="">9646336</span>
+</div>
+
+Non-expandable
+<div class="oui-tbcontainer">
+    <input class="oui-textbox" type="text" id="te" name="te"><br><br>
+</div>
 ```html
 Expandable 
 <div class="oui-tbcontainer"> 
