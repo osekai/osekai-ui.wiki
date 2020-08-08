@@ -6,4 +6,12 @@ This part is really simple. At the top of the css file are these lines.
 --accenttranser: #aa66ffaa;
 ```
 
-just edit the first 6 characters with the hex code of your accent and your good to go.
+you can either just edit these in the osekai ui css file, or if your including the raw github file, add this into another css file:
+```css
+html,
+body {
+    --accent: #66498a;
+    --accenttrans: #66498aee;
+    --accenttranser: #66498aaa
+}
+```
