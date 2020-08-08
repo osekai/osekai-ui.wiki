@@ -34,7 +34,7 @@ Panels automatically scale depending on the screen size.
 
 
 You can also add a subtitle to the panels, using `<h1 class="oui-p-subheader"></h1>`
-
+<br>
 ```html
         <div class="oui-paneloutside">
             <h1 class="oui-p-header">Panel 1</h1>
